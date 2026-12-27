@@ -1,0 +1,44 @@
+*<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTAIL DE RESSOURCES ASSRI</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <header>
+        <h1>PORTAIL DE RESSOURCES ASSRI</h1>
+        <p>Apprendre et reviser la securité des systèmes et réseaux</p>
+    </header>
+
+    <main>
+        <section class="filters">
+            <input type="text" id="searchInput" placeholder="Rechercher une ressource ...">
+              <select id="categoryFiltrer">
+                <option value="">Toutes les categories</option>
+                <option value="reseaux">Reseaux</option>
+                <option value="systeme">Administration systeme</option>
+                <option value="securite">Sécurité</option>
+                <option value="dev">Développement </option>
+              </select>
+        </section>
+        <section class="ressources-grid" id="resourcesContainer">
+            <!--les ressources seront injectees ici par Javascript -->
+        </section>
+    </main>
+    
+    <footer>
+        <p>© 2026 Portail ASSRI - Créé avec ❤️ pendant vos etudes</p>
+    
+    </footer>
+
+    <script src="script.js"></script>
+          
+
+
+        
+    
+</body>
+</html>
